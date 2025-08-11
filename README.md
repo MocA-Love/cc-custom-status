@@ -3,6 +3,9 @@
 Claude Code CLI用のカスタムステータススクリプトです。
 現在のセッション情報（モデル、ディレクトリ、Gitブランチ、トークン使用量など）をリアルタイムで表示します。
 
+<img width="1412" height="222" alt="image" src="https://github.com/user-attachments/assets/0773fce9-ea47-45ee-a4aa-6ca27d4a490d" />
+
+
 ## 機能
 
 - 📊 **リアルタイムトークン追跡**:
